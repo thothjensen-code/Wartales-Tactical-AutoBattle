@@ -1,0 +1,17 @@
+=== RUN   TestLifecycle
+--- PASS: TestLifecycle (2.60s)
+=== RUN   TestLegacy
+--- PASS: TestLegacy (0.66s)
+PASS
+ok  	wartales-autobattle	3.270s
+
+Windows build: compiled successfully (x64 GUI); not executed on Windows.
+HashLink variants:
+00: counts 1 1763 458 91722 0 54142 39745 613 62548 32641 61598
+end 21730392 21730392 11485
+01: counts 1 1763 458 91722 0 54142 39745 613 62548 32641 61598
+end 21730435 21730435 11485
+10: counts 1 1763 458 91722 0 54142 39745 613 62548 32641 61598
+end 21730387 21730387 11485
+11: counts 1 1763 458 91722 0 54142 39745 613 62548 32641 61598
+end 21730430 21730430 11485
